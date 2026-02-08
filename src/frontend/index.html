@@ -1,0 +1,21 @@
+<html lang='en'>
+    <head>
+        <meta charset='UTF-8' />
+        <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+        <title>Valentine&#x27;s Day Website</title>
+        <script>
+            // Runtime configuration injection point
+            // This allows different deployments to use different canister IDs without rebuilding
+            // The build system will replace this with actual configuration values per deployment
+            window.__CAFFEINE_CONFIG__ = window.__CAFFEINE_CONFIG__ || {
+                backend_canister_id: null,
+                ii_derivation_origin: null,
+                host: null
+            };
+        </script>
+    </head>
+    <body>
+        <div id='root'></div>
+        <script type='module' src='/src/main.tsx'></script>
+    </body>
+</html>

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 13,
+  "summary": "Create a Propose Day themed sliding puzzle game where the player slides divided heart pieces to form a complete heart that then beats with special effects and displays a longer custom romantic message on completion.",
+  "architectural_notes": [
+    "Completion/opening messages must preserve exact user-provided punctuation, spacing, and emojis; ensure UI/text rendering supports emoji characters consistently across devices."
+  ],
+  "known_issues": [
+    "Puzzle not working: after arranging/assembling heart pieces, nothing shows up / completion state does not appear."
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-replace-the-current-valentine-interaction-with-a-propose-day-sliding-puzzle-experience-that-starts-by-asking-the-question-will-you-be-mine",
+      "title": "Replace the current Valentine interaction with a Propose Day sliding puzzle experience that starts by asking the question: \"Will you be mine ?\"",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-heart-sliding-puzzle-where-a-heart-image-is-divided-into-multiple-pieces-and-the-player-can-slide-drag-pieces-to-join-them-together-into-the-complete-heart-with-touch-support",
+      "title": "Implement a heart sliding puzzle where a heart image is divided into multiple pieces and the player can slide/drag pieces to join them together into the complete heart (with touch support).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-on-puzzle-completion-animate-the-assembled-heart-to-beat-and-trigger-special-celebratory-effects-then-display-happy-propose-day-babu-and-the-message-in-all-that-is-good-and-all-that-is-hard-in-every-season-of-life-i-will-always-choose-you-babu",
+      "title": "On puzzle completion, animate the assembled heart to \"beat\" and trigger special celebratory effects, then display: \"Happy Propose Day, Babu\" and the message \"In all that is good and all that is hard, in every season of life, I will always choose you, babu\".",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-ui-styling-to-a-coherent-propose-day-romantic-theme-distinct-consistent-colors-typography-layout-that-fits-the-puzzle-celebration-flow-avoiding-a-generic-look-and-ensuring-readability-and-responsiveness",
+      "title": "Update the UI styling to a coherent Propose Day romantic theme (distinct, consistent colors/typography/layout) that fits the puzzle + celebration flow, avoiding a generic look and ensuring readability and responsiveness.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-required-generated-images-to-the-frontend-as-static-assets-under-frontend-public-assets-generated-and-use-them-to-render-the-heart-puzzle-pieces",
+      "title": "Add required generated images to the frontend as static assets under frontend/public/assets/generated and use them to render the heart puzzle pieces.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-heart-sliding-puzzle-so-that-completing-the-puzzle-reliably-triggers-the-completion-state-celebration-effects-and-final-screen-when-all-pieces-are-arranged-in-their-correct-grid-positions",
+      "title": "Fix the heart sliding puzzle so that completing the puzzle reliably triggers the completion state (celebration effects and final screen) when all pieces are arranged in their correct grid positions.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-completion-message-paragraph-text-shown-on-the-completed-screen-with-the-following-exact-english-text-including-punctuation-and-capitalization-from-the-day-i-first-met-you-i-ve-been-consumed-by-the-idea-of-us-being-together-my-heart-and-my-soul-yearns-for-you-day-and-night-thank-you-for-letting-me-be-a-part-of-your-precious-life-i-will-constantly-try-to-be-a-better-person-for-you-and-to-love-you-the-way-you-deserve-to-be-loved-in-all-that-is-good-and-all-that-is-hard-in-every-season-of-life-i-will-always-choose-you-babu",
+      "title": "Replace the completion message paragraph text shown on the completed screen with the following exact English text (including punctuation and capitalization): \"From the day I first met you, I’ve been consumed by the idea of us being together. My heart and my soul yearns for you day and night. Thank you for letting me be a part of your precious life. I will constantly try to be a better person for you and to love you the way you deserve to be loved. In all that is good and all that is hard, in every season of life, I will always choose you, Babu\"",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-completed-final-screen-in-frontend-src-pages-valentinepage-tsx-so-the-completed-state-uses-a-white-background-and-black-text-for-the-completion-message-content",
+      "title": "Update the completed/final screen in `frontend/src/pages/ValentinePage.tsx` so the completed state uses a white background and black text for the completion message content.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-additional-love-themed-special-effects-on-the-completed-final-screen-render-small-floating-heart-particles-in-multiple-different-colors-during-the-completed-state-in-addition-to-any-existing-effects",
+      "title": "Add additional love-themed special effects on the completed/final screen: render small floating heart particles in multiple different colors during the completed state (in addition to any existing effects).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-opening-first-question-text-shown-in-the-puzzle-state-on-frontend-src-pages-valentinepage-tsx-currently-will-you-be-mine-to-exactly-kya-hum-is-kahani-ko-sirf-shuru-nahi-saath-milkar-poora-likhne-ki-koshish-karein",
+      "title": "Update the opening/first question text shown in the puzzle state on `frontend/src/pages/ValentinePage.tsx` (currently \"Will you be mine ?\") to exactly: \"Kya hum is kahani 💌 ko sirf shuru nahi, saath milkar 🫂  poora likhne ki koshish karein 💞?\"",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-completion-final-message-paragraph-text-shown-in-the-completed-state-on-frontend-src-pages-valentinepage-tsx-to-exactly-from-the-day-i-first-met-you-i-ve-been-consumed-by-the-idea-of-us-being-together-my-heart-and-my-soul-yearns-for-you-day-and-night-thank-you-for-letting-me-be-a-part-of-your-precious-life-i-will-constantly-try-to-be-a-better-person-for-you-and-to-love-you-the-way-you-deserve-to-be-loved-in-all-that-is-good-and-all-that-is-hard-in-every-season-of-life-i-will-always-choose-you-babu",
+      "title": "Update the completion/final message paragraph text shown in the completed state on `frontend/src/pages/ValentinePage.tsx` to exactly: \"From the day I first met you🫣, I’ve been consumed by the idea of us being together 🥹. My heart 🫶and my soul yearns for you day ☀️and night🌙. Thank you for letting me be a part of your precious life.😌 I will constantly try to be a better person for you and to love you the way you deserve to be loved. 🥹 In all that is good and all that is hard, in every season of life, I will always choose you, Babu💗\"",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-opening-first-question-headline-shown-in-the-puzzle-state-on-frontend-src-pages-valentinepage-tsx-to-exactly-kya-hum-is-kahani-ko-sirf-shuru-nahi-saath-milkar-poora-likhne-ki-koshish-karein-note-remove-the-emoji-compared-to-the-current-text-and-preserve-the-emojis-and-spacing-exactly",
+      "title": "Update the opening/first question headline shown in the puzzle state on `frontend/src/pages/ValentinePage.tsx` to exactly: \"Kya hum is kahani ko sirf shuru nahi, saath milkar 🫂  poora likhne ki koshish karein 💞?\" (note: remove the 💌 emoji compared to the current text, and preserve the emojis and spacing exactly).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-second-separate-project-by-cloning-the-current-codebase-today-s-version-and-deploy-it-so-it-is-accessible-under-a-different-url-canister-while-keeping-the-existing-project-and-its-current-url-intact-and-unchanged",
+      "title": "Create a second, separate project by cloning the current codebase (today’s version) and deploy it so it is accessible under a different URL/canister, while keeping the existing project and its current URL intact and unchanged.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a Propose Day heart sliding puzzle game: player slides divided heart pieces to assemble a complete heart; upon completion trigger beating-heart animation, special effects, and show text 'Happy Propose Day, Babu' plus the message 'In all that is good and all that is hard, in every season of life, I will always choose you, babu'.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Update the end/completion message text to: \"From the day I first met you, I’ve been consumed by the idea of us being together. My heart and my soul yearns for you day and night. Thank you for letting me be a part of your precious life. I will constantly try to be a better person for you and to love you the way you deserve to be loved. In all that is good and all that is hard, in every season of life, I will always choose you, Babu\".",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Enhance the final/completion page with additional love-themed special effects (e.g., floating small hearts in different colors) and update final page styling to a white background with the message text in black.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Update the opening/first question text to: \"Kya hum is kahani 💌 ko sirf shuru nahi, saath milkar 🫂  poora likhne ki koshish karein 💞?\" and update the final completion message to the emoji-inclusive version provided by the user (including all emojis and spacing).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Update the opening/first question text to exactly: \"Kya hum is kahani ko sirf shuru nahi, saath milkar 🫂  poora likhne ki koshish karein 💞?\" (note: remove the 💌 emoji compared to the prior version).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a second/clone project for today’s version of the site so it deploys under a different URL (keep existing project intact).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "2d",
+  "projectName": "Propose Day heart sliding puzzle game with completion effects and messages",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

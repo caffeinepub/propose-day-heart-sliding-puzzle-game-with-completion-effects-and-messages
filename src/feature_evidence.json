@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-second-separate-project-by-cloning-the-current-codebase-today-s-version-and-deploy-it-so-it-is-accessible-under-a-different-url-canister-while-keeping-the-existing-project-and-its-current-url-intact-and-unchanged",
+      "featureTitle": "Create a second, separate project by cloning the current codebase (today’s version) and deploy it so it is accessible under a different URL/canister, while keeping the existing project and its current URL intact and unchanged.",
+      "files": [
+        "frontend/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor placeholder with no functionality.",
+  "feature_evidence.json": "Feature evidence report describing cloning and deploying a second project, listing affected frontend file and components.",
+  "frontend-file-summaries.txt": "Collection of prewritten summaries for multiple frontend source files detailing UI, puzzle logic, hooks, and config behavior.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH color variables, theme tokens, and dark mode overrides.",
+  "frontend/index.html": "HTML entry point that injects runtime config into window.__CAFFEINE_CONFIG__ and loads the React app.",
+  "frontend/src/App.tsx": "Main app layout rendering decorative backgrounds, ValentinePage, and footer.",
+  "frontend/src/components/ConfettiEffect.tsx": "Confetti animation component generating 60 randomized falling pieces using romantic color tones.",
+  "frontend/src/components/FloatingHearts.tsx": "Continuously spawning floating heart animation using lucide-react icons with timed intervals.",
+  "frontend/src/components/Footer.tsx": "Footer with copyright text, animated heart icon, and caffeine.ai attribution.",
+  "frontend/src/components/MultiColorFloatingHearts.tsx": "Upward-floating multi‑colored heart animation capped to 25 active hearts with recurring generation.",
+  "frontend/src/components/puzzle/HeartSlidingPuzzle.tsx": "3x3 sliding puzzle that shuffles pieces, supports drag-and-drop with snapping/swapping, and triggers onComplete when solved.",
+  "frontend/src/components/puzzle/puzzleTypes.ts": "Defines PuzzlePiece interface and constants for grid size and piece count.",
+  "frontend/src/components/puzzle/usePointerDrag.ts": "Custom pointer‑drag handler managing drag state, movement updates, and drop callbacks for puzzle pieces.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages a backend actor using the current Internet Identity, recreating and invalidating dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an authentication context using Internet Identity, handling identity loading, login, logout, and status tracking.",
+  "frontend/src/index.css": "Defines global Tailwind styles, theme variables, and custom animations for a romantic Valentine-themed UI.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and Internet Identity providers.",
+  "frontend/src/pages/ValentinePage.tsx": "Implements the main Valentine puzzle page with heart puzzle gameplay, animations, and completion effects.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom colors, animations, fonts, and theme extensions for the romantic UI.",
+  "project_state.json": "Describes project goals, features, issues, and requirements for a Propose Day themed sliding heart puzzle experience."
+}

@@ -1,2 +1,3 @@
-# propose-day-heart-sliding-puzzle-game-with-completion-effects-and-messages
-Exported from Caffeine project: Propose Day heart sliding puzzle game with completion effects and messages
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

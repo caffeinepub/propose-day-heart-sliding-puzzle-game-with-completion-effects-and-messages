@@ -1,0 +1,39 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Support cloned deployment via frontend runtime/build configuration (separate URL/canister without UI changes)",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "summary": "Enable deploying a clone under a different URL/canister by making frontend configuration (e.g., canister identifiers/origins) externally settable per deployment, without changing user-visible UI/content.",
+      "acceptanceCriteria": [
+        "A new project is created as a clone of the current project’s code (today’s version).",
+        "The cloned project deploys successfully and is accessible at a different URL than the existing project.",
+        "The existing project remains deployed and accessible at its original URL, with no changes to its current behavior/content as a result of cloning.",
+        "Both URLs can be opened independently and show the expected site without redirecting to each other."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/config.ts",
+          "operation": "create",
+          "description": "Create a single frontend configuration module (provided by core-infrastructure) that loads runtime/build-time values (e.g., backend canister identifier and Internet Identity derivation origin) so a cloned deployment can point at a different canister/URL without changing any UI strings. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Add a non-visual runtime configuration injection mechanism (e.g., a script assigning a global config object) so two deployments can ship the same compiled assets while differing in canister/URL configuration; ensure this introduces no new user-facing text changes."
+        },
+        {
+          "path": "frontend/src/hooks/useActor.ts",
+          "operation": "modify",
+          "description": "Update actor creation to read the backend target (canister identifier/host context) from the centralized config module so the cloned deployment can talk to its own canister while the original continues to target its existing canister. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useInternetIdentity.ts",
+          "operation": "modify",
+          "description": "Ensure Internet Identity configuration (e.g., derivation origin) is sourced from the centralized config module so the cloned deployment can be configured independently, without altering page copy or visible behavior. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

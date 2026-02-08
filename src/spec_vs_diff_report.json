@@ -1,0 +1,63 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T03:07:59.914Z",
+  "summary": "The diff does not implement the requested “clone project and deploy under a new URL while keeping the existing deployment unchanged” requirement. Instead, it introduces/reflects substantial application/UI/puzzle changes and runtime configuration plumbing, including user-facing text changes, which are explicitly out of scope.",
+  "missing_requirements": [
+    {
+      "id": "REQ-13",
+      "requirement": "Create a second, separate project by cloning the current codebase (today’s version) and deploy it so it is accessible under a different URL/canister, while keeping the existing project and its current URL intact and unchanged.",
+      "reason": "The diff shows only in-repo code/config changes; there is no evidence of creating a second project, duplicating deployment configuration, or producing a separate deployed URL/canister while preserving the original deployment unchanged.",
+      "evidence": [
+        "project_state.json",
+        "frontend/index.html",
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Backend actor emptied/changed to an empty actor definition.",
+      "reason": "BuildRequest is about cloning/deploying under a new URL without changing behavior; modifying backend code is not requested and risks changing behavior.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Runtime configuration injection mechanism added to HTML via window.__CAFFEINE_CONFIG__ for canister/II/host values.",
+      "reason": "Not requested by REQ-13; this is additional deployment/config plumbing beyond “clone project and deploy”.",
+      "evidence": [
+        "frontend/index.html",
+        "frontend-file-summaries.txt (frontend/src/config.ts, frontend/src/hooks/useActor.ts, frontend/src/hooks/useInternetIdentity.ts)"
+      ]
+    },
+    {
+      "description": "Multiple user-facing UI/theme/puzzle changes (romantic theme, animations, new components, confetti/floating hearts, puzzle implementation details).",
+      "reason": "Explicit constraint: “Do not introduce new user-facing text changes” and non-goal: “Adding new features or changing puzzle behavior.” The diff summary indicates significant new/changed UI behavior and content.",
+      "evidence": [
+        "frontend-file-summaries.txt (frontend/src/index.css, frontend/src/App.tsx, frontend/src/pages/ValentinePage.tsx, frontend/src/components/ConfettiEffect.tsx, frontend/src/components/FloatingHearts.tsx, frontend/src/components/MultiColorFloatingHearts.tsx, frontend/src/components/puzzle/*, frontend/src/components/Footer.tsx, frontend/tailwind.config.js)"
+      ]
+    },
+    {
+      "description": "User-facing text/content changes on the Valentine/Propose page (Hindi question and emoji-rich completion message referenced).",
+      "reason": "Directly violates the constraint to avoid user-facing text changes for this request.",
+      "evidence": [
+        "frontend-file-summaries.txt (frontend/src/pages/ValentinePage.tsx)"
+      ]
+    },
+    {
+      "description": "Project metadata/state updated to describe a Propose Day themed sliding puzzle feature set.",
+      "reason": "Not part of REQ-13; indicates focus on feature work rather than cloning/deploying under a new URL.",
+      "evidence": [
+        "project_state.json"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.html",
+    "project_state.json"
+  ]
+}
